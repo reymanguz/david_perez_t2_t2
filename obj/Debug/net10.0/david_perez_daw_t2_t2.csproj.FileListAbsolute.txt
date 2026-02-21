@@ -1,0 +1,14 @@
+C:\Users\david\OneDrive\Documentos\Universidad europea\Universidad europea\fundametnos de programacion\david_perez_daw_t2_t2\bin\Debug\net10.0\david_perez_daw_t2_t2.exe
+C:\Users\david\OneDrive\Documentos\Universidad europea\Universidad europea\fundametnos de programacion\david_perez_daw_t2_t2\bin\Debug\net10.0\david_perez_daw_t2_t2.deps.json
+C:\Users\david\OneDrive\Documentos\Universidad europea\Universidad europea\fundametnos de programacion\david_perez_daw_t2_t2\bin\Debug\net10.0\david_perez_daw_t2_t2.runtimeconfig.json
+C:\Users\david\OneDrive\Documentos\Universidad europea\Universidad europea\fundametnos de programacion\david_perez_daw_t2_t2\bin\Debug\net10.0\david_perez_daw_t2_t2.dll
+C:\Users\david\OneDrive\Documentos\Universidad europea\Universidad europea\fundametnos de programacion\david_perez_daw_t2_t2\bin\Debug\net10.0\david_perez_daw_t2_t2.pdb
+C:\Users\david\OneDrive\Documentos\Universidad europea\Universidad europea\fundametnos de programacion\david_perez_daw_t2_t2\obj\Debug\net10.0\david_perez_daw_t2_t2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\david\OneDrive\Documentos\Universidad europea\Universidad europea\fundametnos de programacion\david_perez_daw_t2_t2\obj\Debug\net10.0\david_perez_daw_t2_t2.AssemblyInfoInputs.cache
+C:\Users\david\OneDrive\Documentos\Universidad europea\Universidad europea\fundametnos de programacion\david_perez_daw_t2_t2\obj\Debug\net10.0\david_perez_daw_t2_t2.AssemblyInfo.cs
+C:\Users\david\OneDrive\Documentos\Universidad europea\Universidad europea\fundametnos de programacion\david_perez_daw_t2_t2\obj\Debug\net10.0\david_perez_daw_t2_t2.csproj.CoreCompileInputs.cache
+C:\Users\david\OneDrive\Documentos\Universidad europea\Universidad europea\fundametnos de programacion\david_perez_daw_t2_t2\obj\Debug\net10.0\david_perez_daw_t2_t2.dll
+C:\Users\david\OneDrive\Documentos\Universidad europea\Universidad europea\fundametnos de programacion\david_perez_daw_t2_t2\obj\Debug\net10.0\refint\david_perez_daw_t2_t2.dll
+C:\Users\david\OneDrive\Documentos\Universidad europea\Universidad europea\fundametnos de programacion\david_perez_daw_t2_t2\obj\Debug\net10.0\david_perez_daw_t2_t2.pdb
+C:\Users\david\OneDrive\Documentos\Universidad europea\Universidad europea\fundametnos de programacion\david_perez_daw_t2_t2\obj\Debug\net10.0\david_perez_daw_t2_t2.genruntimeconfig.cache
+C:\Users\david\OneDrive\Documentos\Universidad europea\Universidad europea\fundametnos de programacion\david_perez_daw_t2_t2\obj\Debug\net10.0\ref\david_perez_daw_t2_t2.dll

@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "david_perez_daw_t2_t2/1.0.0": {
+        "runtime": {
+          "david_perez_daw_t2_t2.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "david_perez_daw_t2_t2/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
